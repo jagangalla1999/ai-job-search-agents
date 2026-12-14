@@ -1,0 +1,5 @@
+{
+  "core_skills": ["SQL", "Power BI", "Python", "Databricks", "Azure Data Factory", "Data Validation", "Requirements", "Oracle"],
+  "secondary_skills": ["PySpark", "Snowflake", "Tableau", "QuickSight", "AWS", "dbt", "DAX", "UAT", "Jira"],
+  "watch_list": ["Java", "Kubernetes", "Terraform", "Kafka", "SAP"]
+}
